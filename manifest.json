@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "total_files": 16,
+  "total_bytes": 88649612,
+  "files": [
+    {
+      "name": "Aller_Bd.ttf",
+      "path": "fonts/Aller_Bd.ttf",
+      "size": 128368,
+      "sha256": "8518454f34e629edae988ecbdb35196519695fa0ce0f212270b2aa1d3d335069"
+    },
+    {
+      "name": "FZKATJW.ttf",
+      "path": "fonts/FZKATJW.ttf",
+      "size": 2852808,
+      "sha256": "d3988cdca576ea293487944aac33855fa6f92ab9a163f42b198339db00b0b596"
+    },
+    {
+      "name": "FZSEJW.ttf",
+      "path": "fonts/FZSEJW.ttf",
+      "size": 3561264,
+      "sha256": "dc9862417e867e7018c0e87a6bf9677a8fde25ab504bfcb05e5926c24a02e3c8"
+    },
+    {
+      "name": "FZSJ-QINGCRJ.ttf",
+      "path": "fonts/FZSJ-QINGCRJ.ttf",
+      "size": 4341676,
+      "sha256": "40df2ae9d2ea46549b141947492e7111240fd2385fd2cc5355bf4708bb086983"
+    },
+    {
+      "name": "FZXS14.ttf",
+      "path": "fonts/FZXS14.ttf",
+      "size": 2258080,
+      "sha256": "c1bfb94df96b5e907a0a07c87ab79d50703bd887c0d953e75aa2ea8620e25193"
+    },
+    {
+      "name": "GlowSansSC-Normal-Heavy.otf",
+      "path": "fonts/GlowSansSC-Normal-Heavy.otf",
+      "size": 9241072,
+      "sha256": "6f7c4704c1ebf564cbd5fbefed3f497fc7d735521364debe2feb3b38153ec321"
+    },
+    {
+      "name": "HiraginoMin-W5-90-RKSJ-H-2.ttc",
+      "path": "fonts/HiraginoMin-W5-90-RKSJ-H-2.ttc",
+      "size": 6896064,
+      "sha256": "52b1b0e94d3a8af284ca0d57c23e74aaed003859c597d047c4b0c3411f451ed7"
+    },
+    {
+      "name": "Neo Sans Bold.ttf",
+      "path": "fonts/Neo Sans Bold.ttf",
+      "size": 77040,
+      "sha256": "a16697363125301eb3ef47fd308c94b6924a0932d6f3b8b70194cc38869eac52"
+    },
+    {
+      "name": "NotoSansSC-Bold.ttf",
+      "path": "fonts/NotoSansSC-Bold.ttf",
+      "size": 10550116,
+      "sha256": "297c1dd08c6176525405620d8425213906a7759cc3fe2b8dfa22991163bead36"
+    },
+    {
+      "name": "NotoSansSC-Regular.ttf",
+      "path": "fonts/NotoSansSC-Regular.ttf",
+      "size": 10560380,
+      "sha256": "ae82f4e2a55e1316a55bcc1d05e9555ce08d8bda07e893b486896b626fd852ff"
+    },
+    {
+      "name": "NotoSerifSC-Bold.otf",
+      "path": "fonts/NotoSerifSC-Bold.otf",
+      "size": 11728184,
+      "sha256": "fbb49fb1f7851e663b683d85d1cc8e81cda8c0a227f24964d067b188b8cba946"
+    },
+    {
+      "name": "NotoSerifSC-Regular.otf",
+      "path": "fonts/NotoSerifSC-Regular.otf",
+      "size": 11214632,
+      "sha256": "4f05a61b6543b1e595cfdf98b915b8e80ae804d5d0df5aa6ab0ca75bac296699"
+    },
+    {
+      "name": "RoGSanSrfStd-Bd.otf",
+      "path": "fonts/RoGSanSrfStd-Bd.otf",
+      "size": 1347308,
+      "sha256": "299f361bd5ca959494799fe804046aa7ccae1748ceaebad927ad95a9737a312c"
+    },
+    {
+      "name": "consola.ttf",
+      "path": "fonts/consola.ttf",
+      "size": 459180,
+      "sha256": "c6e6ce8119fdd47ec6a5449a08e2d2ad7f41ea03143aae193068ed9fa58eaebc"
+    },
+    {
+      "name": "上首方糖体.ttf",
+      "path": "fonts/上首方糖体.ttf",
+      "size": 2338604,
+      "sha256": "040b439cd7eecc6653e257942d51aa0034422182e362a7641cbe20b879b9c0ec"
+    },
+    {
+      "name": "庞门正道粗书体.ttf",
+      "path": "fonts/庞门正道粗书体.ttf",
+      "size": 11094836,
+      "sha256": "06b2048c592b1dae43b7ab895c941fbc7cfe11060da1c0cb8e68cb178ae6735a"
+    }
+  ]
+}
